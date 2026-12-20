@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gideon Ogbonna | AI/ML Trainee</title>
+<meta name="description" content="Portfolio of Gideon Nnamdi Ogbonna, a Mechanical Engineering student at UNN training in AI and machine learning. Python, pandas, scikit-learn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f5f8; --ink:#16202e; --muted:#5a6678; --line:#cfd8e3; --accent:#2a55d6;
+  --c1:#5b2a86; --c2:#1f9e89; --c3:#e8b400; --grid:#e3e9f0;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+}
+:root:not([data-theme="light"]){color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#11161e; --ink:#e8edf4; --muted:#9aa7b8; --line:#2a3443; --accent:#7f9cff;
+    --c1:#a37bd6; --c2:#3cc4ae; --c3:#f2c230; --grid:#18202b;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:var(--body); font-size:1.05rem; line-height:1.65; color:var(--ink);
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px;
+}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{padding:20px 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mark{font-family:var(--display);font-weight:700;text-decoration:none;color:var(--ink)}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 72px}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;margin:0 0 20px;letter-spacing:-.02em}
+.hero p.lead{font-size:1.2rem;max-width:34ch;margin:0 0 28px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--accent)}
+.plot{background:var(--paper);border:1.5px solid var(--ink);border-radius:4px;padding:10px 10px 6px}
+.plot svg{display:block;width:100%;height:auto}
+.plot figcaption{font-size:.85rem;color:var(--muted);padding:6px 4px 2px}
+section{padding:48px 0;border-top:1.5px solid var(--line);background:var(--paper)}
+h2{font-family:var(--display);font-size:1.9rem;margin:0 0 20px;letter-spacing:-.01em}
+.about p{max-width:62ch;margin:0 0 14px}
+.proj{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0}
+.proj h3{font-family:var(--display);font-size:1.25rem;margin:0}
+.proj .tools{color:var(--muted);font-size:.95rem;margin-top:4px}
+.proj p{margin:0 0 8px;max-width:60ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px 32px}
+.skills h3{font-family:var(--display);font-size:1.05rem;margin:0 0 6px}
+.skills p{margin:0;color:var(--muted)}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:10px 0;border-bottom:1px solid var(--line);max-width:70ch}
+ul.plain li:last-child{border-bottom:0}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:32px 0 48px}
+  .proj{grid-template-columns:1fr}
+  nav a{margin:0 16px 0 0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">Gideon Ogbonna</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Gideon Ogbonna</h1>
+      <p class="lead">Mechanical engineering student training in AI and machine learning.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://github.com/gideonogbonna">View my GitHub</a>
+        <a class="btn" href="mailto:nnamdigideon2708@gmail.com">Email me</a>
+      </div>
+    </div>
+    <figure class="plot" aria-label="Scatter plot of three clusters, drawn from my clustering project">
+      <svg id="clusters" viewBox="0 0 400 300" role="img" aria-hidden="true"></svg>
+      <figcaption>Three customer groups found with clustering, one of my projects below.</figcaption>
+    </figure>
+  </div>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I study Mechanical Engineering at the University of Nigeria, Nsukka (300 Level, graduating 2029), and I am training in AI and machine learning with Tech4Youth.</p>
+      <p>I work in Python with pandas, NumPy, Matplotlib and scikit-learn, and I learn by building. My engineering background taught me to break problems into parts and test each one, and I use the same approach with data.</p>
+      <p>I am looking for an AI/ML internship or a remote role where I can contribute and keep learning.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <article class="proj">
+        <div>
+          <h3>Customer Clustering</h3>
+          <div class="tools">Python, pandas, scikit-learn, Matplotlib</div>
+        </div>
+        <div>
+          <p>Groups customers into three clusters with unsupervised learning, then reduces the data to two dimensions with PCA to plot and check the groups.</p>
+          <a href="https://github.com/gideonogbonna/clustering-project">See the code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div>
+          <h3>House Price Prediction</h3>
+          <div class="tools">Python, pandas, XGBoost</div>
+        </div>
+        <div>
+          <p>A regression model that predicts house prices from property features, built with XGBRegressor in a Jupyter notebook.</p>
+          <a href="https://github.com/gideonogbonna/house-price-prediction">See the code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div>
+          <h3>Loan Status Prediction</h3>
+          <div class="tools">Python, pandas, scikit-learn</div>
+        </div>
+        <div>
+          <p>A classification model that predicts whether a loan application is approved, after cleaning the data and filling in missing values.</p>
+          <a href="https://github.com/gideonogbonna/loan-status-prediction">See the code on GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Programming</h3><p>Python</p></div>
+        <div><h3>Data and machine learning</h3><p>pandas, NumPy, scikit-learn, XGBoost, data cleaning, model evaluation</p></div>
+        <div><h3>Visualisation</h3><p>Matplotlib</p></div>
+        <div><h3>Tools</h3><p>Jupyter Notebook, VS Code, GitHub</p></div>
+        <div><h3>Other</h3><p>Faceless content creation, video editing with CapCut</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="wrap">
+      <h2>Training and certificates</h2>
+      <ul class="plain">
+        <li><strong>Tech4Youth AI/ML Training Programme</strong>, from November 2026 (in progress)</li>
+        <li><strong>NAFEST 2026 Career Centre</strong>, Certificate of Participation from the National Council for Arts and Culture, ICC Enugu, 23 to 27 November 2026</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <ul class="plain">
+        <li>Email: <a href="mailto:nnamdigideon2708@gmail.com">nnamdigideon2708@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/gideonogbonna">github.com/gideonogbonna</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/gideon-nnamdi-ogbonna-ml">linkedin.com/in/gideon-nnamdi-ogbonna-ml</a></li>
+        <li>Based in Nsukka, Enugu State, Nigeria. Open to AI/ML internships and remote work.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Gideon Nnamdi Ogbonna</div></footer>
+
+<script>
+(function(){
+  var svg=document.getElementById("clusters");
+  var seed=7;
+  function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+  function gauss(){return (rnd()+rnd()+rnd()+rnd()-2)*1.2}
+  var groups=[
+    {x:120,y:190,sx:34,sy:28,n:70,c:"var(--c1)"},
+    {x:270,y:170,sx:42,sy:30,n:90,c:"var(--c2)"},
+    {x:210,y:70,sx:40,sy:22,n:60,c:"var(--c3)"}
+  ];
+  var out='<line x1="30" y1="270" x2="380" y2="270" stroke="currentColor" stroke-opacity=".5"/><line x1="30" y1="20" x2="30" y2="270" stroke="currentColor" stroke-opacity=".5"/>';
+  groups.forEach(function(g){
+    for(var i=0;i<g.n;i++){
+      var x=Math.max(38,Math.min(376,g.x+gauss()*g.sx));
+      var y=Math.max(24,Math.min(264,g.y+gauss()*g.sy));
+      out+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.2" fill="'+g.c+'" fill-opacity=".8"/>';
+    }
+  });
+  svg.innerHTML=out;
+  svg.style.color="var(--muted)";
+})();
+</script>
+</body>
+</html>
